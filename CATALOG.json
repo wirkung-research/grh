@@ -1,10 +1,10 @@
 {
   "repository": "wirkung-research/grh",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
   "engine_files": 0,
-  "file_count": 27,
-  "merkle_root": "423f38d837494e7b3c60cc8cd33a48989652f35a9b333bd3ab97981579543ede",
+  "file_count": 41,
+  "merkle_root": "8a19d45d89d7303d482af00a5318b1e35399861c7247bfa7f54b06a56f72b40c",
   "files": [
     {
       "path": ".gitignore",
@@ -13,13 +13,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2910,
-      "sha256": "2cc00b505c33c31d92cf1ed9b3abc789714534b0327cff72492ed34be858bffb"
+      "bytes": 3464,
+      "sha256": "21fe3867fcb67cb1c0e262f23cc7bd56e912b2381904d0bff14c839e810b70ab"
     },
     {
       "path": "CITATION.cff",
       "bytes": 971,
-      "sha256": "656b8e2a6fbffc0c0a9490b7b981551033b3103e0745c9a003f1c9fe0e0b3023"
+      "sha256": "d33f50a22e21064e3243f263b2cb8f69a2d7f3e92ac7ef58f6e31e43417a6782"
     },
     {
       "path": "LICENSE",
@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11635,
-      "sha256": "e3d173ef3379618463a8a02ab0c0bd8e29894a6a04c56cd0a284929755523586"
+      "bytes": 13952,
+      "sha256": "04e2a24e931a603da06c91ad0bed36331464def36cc2cf71b792387e1da95e3b"
     },
     {
       "path": "certs/theorem_grh_dirichlet_heegner_and_jensen_dossier.json",
@@ -40,6 +40,11 @@
       "path": "certs/verification_receipt.json",
       "bytes": 1956,
       "sha256": "2deac6fd847faee84bf902b1cadab295acad0b6646e3fd5fc8200f03c3c0bd9b"
+    },
+    {
+      "path": "paper/WIRKUNG_GRAND_RH_V2_DELTA_2026.md",
+      "bytes": 13770,
+      "sha256": "5132b22c4f8768337688f54abb155011c978285cea594cc56e55fd5b358ebc61"
     },
     {
       "path": "paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md",
@@ -55,6 +60,16 @@
       "path": "paper/Wirkung_GRH_And_Grand_RH_2026.tex",
       "bytes": 102489,
       "sha256": "787e3eb03bb44b3ae2dd144be16050a26f7f039622d41cebd9587bb529314885"
+    },
+    {
+      "path": "paper/Wirkung_Grand_RH_V2_Delta_2026.pdf",
+      "bytes": 622184,
+      "sha256": "a86182381a368dab217532de358d941ccb119e2d302552b6417e4e02889f1545"
+    },
+    {
+      "path": "paper/Wirkung_Grand_RH_V2_Delta_2026.tex",
+      "bytes": 37842,
+      "sha256": "7e4b28714fe8c797c383e313386811d208867c759a57d6ff49bdd2e47ce0d11c"
     },
     {
       "path": "proofs/GrhFossJensenAndXiDirichletCore.lean",
@@ -90,6 +105,31 @@
       "path": "proofs/GrhThetaChainAndRallisCore.lean",
       "bytes": 33926,
       "sha256": "6b0f2f5606c92cf6f3ab423cdae582c2c8ed041ca9fb9166c81aaa5f7cdc3516"
+    },
+    {
+      "path": "proofs/GrhV2ArtinAramataHeilbronnCore.lean",
+      "bytes": 55793,
+      "sha256": "fd1ef321f07066375a78093b0c55bfb311d48975fa638eb9bc18d1736d90edbf"
+    },
+    {
+      "path": "proofs/GrhV2GlnAutomorphicCore.lean",
+      "bytes": 50741,
+      "sha256": "1a452a1de56c73aef09e2ceb738dd595c5fadb5b8873de4af9920ce6a0f64841"
+    },
+    {
+      "path": "proofs/GrhV2MasterGrandSynthesisCore.lean",
+      "bytes": 31770,
+      "sha256": "cc02f5f68655a0b1401758409f4c5921a546657e84ca82b9b8ff2a4b2aacb9a4"
+    },
+    {
+      "path": "proofs/GrhV2MixedSignatureCmDescentCore.lean",
+      "bytes": 37223,
+      "sha256": "da36773ffc7ce137e85abe3de4e49128fe7478adee81c0b98db8d97061ef4c70"
+    },
+    {
+      "path": "proofs/GrhV2TotallyRealHeckeCore.lean",
+      "bytes": 49151,
+      "sha256": "251edee746316664ad4d4634bcdeb2bf578c6fba45999244081ded980261f7a6"
     },
     {
       "path": "proofs/lean-toolchain",
@@ -135,6 +175,36 @@
       "path": "smt2/grh_theta_rallis_z3.smt2",
       "bytes": 7356,
       "sha256": "1f033196ce3d1dbb627e4fc15154c822d00715cee88de8e0b4e406d2f0a34102"
+    },
+    {
+      "path": "smt2/grh_v2_artin_aramata_z3.smt2",
+      "bytes": 8345,
+      "sha256": "5e79c2ce6ac3b60c539db7d005e7644ed4ed9f644087b6e056e874f73236836e"
+    },
+    {
+      "path": "smt2/grh_v2_gln_automorphic_z3.smt2",
+      "bytes": 6344,
+      "sha256": "a741864c30f80b85a3480a42091c0b90d40c89149a39090cfa86d27668fcb63f"
+    },
+    {
+      "path": "smt2/grh_v2_grand_bitvec_bwz.smt2",
+      "bytes": 5406,
+      "sha256": "f79df55767bbe046eec60b6bd36923bac89ebf6109411838e3837db3757672f6"
+    },
+    {
+      "path": "smt2/grh_v2_master_synthesis_z3.smt2",
+      "bytes": 4842,
+      "sha256": "cdf7f6db25da7be63c5abc0b1248084d83364a9ce7963be60924b26c3d9fbae0"
+    },
+    {
+      "path": "smt2/grh_v2_mixed_cm_descent_z3.smt2",
+      "bytes": 6221,
+      "sha256": "19adce18a3c09f373b13f88e23557fc8c674570287b46b1e845b84dcd1f3a39d"
+    },
+    {
+      "path": "smt2/grh_v2_totally_real_hecke_z3.smt2",
+      "bytes": 7555,
+      "sha256": "855aad76381e909c2becf423c44de94a425fbec1d18d5fe0ebf07f1912605e9c"
     },
     {
       "path": "verify_all.sh",

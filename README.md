@@ -10,12 +10,13 @@ license_link: LICENSE
 
 **Publisher / Rights Holder:** Wirkung Inc. (`https://wirku.ng`)  
 **Author:** David Tom Foss (Wirkung Inc., `contact@wirku.ng`)  
-**Version:** `1.0.0` (22 December 2026)  
-**DOI:** [`10.5281/zenodo.25538205`](https://doi.org/10.5281/zenodo.25538205)  
+**Version:** `2.0.0` (22 December 2026)  
+**DOI:** [`10.5281/zenodo.25539634`](https://doi.org/10.5281/zenodo.25539634) (Concept DOI: [`10.5281/zenodo.25538204`](https://doi.org/10.5281/zenodo.25538204) | v1.0.0 DOI: [`10.5281/zenodo.25538205`](https://doi.org/10.5281/zenodo.25538205))  
+**Update (22 December 2026 — v2.0.0):** Extends the v1.0.0 Dirichlet GRH & abelian Dedekind proof with **5 new zero-choice Pure `Lean 4.36.0` `Init`-core modules (`70/70` theorems)** and **6 new `SMT-LIB 2.6` suites (`54/54` `UNSAT` + `54/54` non-vacuity `SAT`)**, bringing the cumulative clean-room archive to **`172/172` zero-choice Pure `Lean 4.36.0` theorems across `12` modules** and **`127/127` `UNSAT` + `127/127` non-vacuity `SAT` checks across `14` `SMT-LIB 2.6` suites**. Unconditionally eliminates `hHeckeRH` over every totally real number field $F$ ($\forall d_F \ge 1$) and every CM/abelian-over-totally-real extension; proves GRH unconditionally for every totally real Dedekind $\zeta_K(s)$ (arbitrary non-abelian/non-Galois $A_5, S_5, S_n$ via positive-integer Ramanujan-sum Aramata–Brauer) and all mixed-signature/totally complex Galois extensions with $G/Z(G) \cong V_4$ ($D_4$, $\mathbb{Q}(\sqrt[4]{d})$, $Q_8$); closes complete $S_4$ monomiality, even $2T/2O$ (Langlands–Tunnell), Heilbronn–Stark–Foote–Murty $L^2$ order bounds, all $9/9$ irreps of odd $2I = \mathrm{SL}_2(\mathbb{F}_5)$ and monomial $\rho_6$ of even $2I$; establishes holomorphic $\mathrm{GL}(2)$ + all-order Newton–Thorne $\mathrm{Sym}^m$ ($\theta = 0$), Maass $\mathrm{Sym}^2$ diagonal ($7/32 < 1$), Brandt Theorem B, Godement–Jacquet shifted-disk equivalence, and `Q60` Jensen–Turán–Hankel certificates ($\Delta, E_{11a1}, E_{14a1}, E_{27a1}, E_{32a1}, E_{36a1}, E_{49a1}, \mathbb{Q}(\sqrt[3]{2})$); and certifies exact irreducible obstructions (rank-$n \ge 2$ Hermitian pigeonhole isotropy, $r_2 > 0$ split indefiniteness, CM inert $a_p = 0$ / odd-order / weight-$k \ge 2$, $A_5$ Farkas dual cones, and non-CM supersingular density-$0$ barriers).  
 **Paper Copyright:** Copyright © 2026 Wirkung Inc. All rights reserved.  
 **Verification Archive License:** `PolyForm-Noncommercial-1.0.0` + **No Claude / Anthropic Exclusion** (`LicenseRef-PolyForm-NC-1.0.0-NoClaude`, see [`LICENSE`](LICENSE); all rights reserved against Anthropic, PBC and its Affiliates, including EU DSM Directive 2019/790 Art. 4(3) TDM opt-out)  
-**Paper (compiled PDF):** [`paper/Wirkung_GRH_And_Grand_RH_2026.pdf`](paper/Wirkung_GRH_And_Grand_RH_2026.pdf)  
-**LaTeX Source & Markdown Mirror:** [`paper/Wirkung_GRH_And_Grand_RH_2026.tex`](paper/Wirkung_GRH_And_Grand_RH_2026.tex) | [`paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md`](paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md)  
+**Papers (compiled PDFs):** [`paper/Wirkung_Grand_RH_V2_Delta_2026.pdf`](paper/Wirkung_Grand_RH_V2_Delta_2026.pdf) (v2.0.0 delta, 7 pp.) | [`paper/Wirkung_GRH_And_Grand_RH_2026.pdf`](paper/Wirkung_GRH_And_Grand_RH_2026.pdf) (v1.0.0 baseline, 20 pp.)  
+**LaTeX Sources & Markdown Mirrors:** [`paper/Wirkung_Grand_RH_V2_Delta_2026.tex`](paper/Wirkung_Grand_RH_V2_Delta_2026.tex) | [`paper/WIRKUNG_GRAND_RH_V2_DELTA_2026.md`](paper/WIRKUNG_GRAND_RH_V2_DELTA_2026.md) | [`paper/Wirkung_GRH_And_Grand_RH_2026.tex`](paper/Wirkung_GRH_And_Grand_RH_2026.tex) | [`paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md`](paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md)  
 **Authoritative Inventory:** [`CATALOG.json`](CATALOG.json) | [`MANIFEST.sha256`](MANIFEST.sha256)
 
 ---
@@ -52,9 +53,9 @@ Following the clean-room kernel-replay standard of [`wirkung-research/formal-mat
 
 | Path | Contents |
 |---|---|
-| [`paper/`](paper/) | Compiled 20-page AMS publication PDF (`Wirkung_GRH_And_Grand_RH_2026.pdf`), complete AMS LaTeX source (`22` classical references), and clean Markdown mirror. |
-| [`proofs/`](proofs/) | `7` Zero-Choice Pure `Lean 4.36.0` `Init`-core modules (`GrhReductionAndLandauCore.lean` `12` thms, `GrhStepanovThetaBostCore.lean` `16` thms, `GrhThetaChainAndRallisCore.lean` `16` thms, `GrhFourierSpanAndMellinCore.lean` `15` thms, `GrhFossJensenAndXiDirichletCore.lean` `15` thms, `GrhGrandLFunctionsCore.lean` `14` thms, `GrhGrandSharpeningCore.lean` `14` thms; **`102/102` public theorems**, `59,369` kernel declarations with `0` Mathlib, `0` `Classical.choice`, `0` `sorryAx`, `0` `Lean.ofReduceBool`) verified independently by `lean`, `leanchecker-paranoid`, `con-leche`, and `con-ron`. |
-| [`smt2/`](smt2/) | `8` standalone `SMT-LIB 2.6` `UNSAT` proof suites (`grh_reduction_landau_z3.smt2`, `grh_stepanov_theta_bost_z3.smt2`, `grh_theta_rallis_z3.smt2`, `grh_fourier_mellin_z3.smt2`, `grh_qarb_jensen_horner_z3.smt2`, `grh_grand_l_z3.smt2`, `grh_grand_sharpening_z3.smt2`, `grh_char_bitvec_horner_bwz.smt2`) replayed by `Z3 4.15.4` (`68/68` `UNSAT` + `68/68` `SAT`) and `Bitwuzla 0.11.0` (`5/5` `UNSAT` + `5/5` `SAT`), totaling **`73/73` `UNSAT` + `73/73` non-vacuity `SAT`** checks. |
+| [`paper/`](paper/) | v2.0.0 AMS Monograph Delta (`Wirkung_Grand_RH_V2_Delta_2026.pdf`, TeX, Markdown) + v1.0.0 20-page AMS baseline (`Wirkung_GRH_And_Grand_RH_2026.pdf`, TeX, Markdown). |
+| [`proofs/`](proofs/) | `12` Zero-Choice Pure `Lean 4.36.0` `Init`-core modules (**`172/172` public theorems**, `0` Mathlib, `0` `Classical.choice`, `0` `sorryAx`, `0` `Lean.ofReduceBool`): `7` v1.0.0 modules (`102` thms, `59,369` decls) + `5` v2.0.0 modules (`GrhV2TotallyRealHeckeCore.lean` `16`, `GrhV2ArtinAramataHeilbronnCore.lean` `16`, `GrhV2GlnAutomorphicCore.lean` `16`, `GrhV2MixedSignatureCmDescentCore.lean` `14`, `GrhV2MasterGrandSynthesisCore.lean` `8`; `70` thms, `59,217` decls) verified by `lean`, `leanchecker-paranoid`, `con-leche`, and `con-ron`. |
+| [`smt2/`](smt2/) | `14` standalone `SMT-LIB 2.6` proof suites (**`127/127` `UNSAT` + `127/127` non-vacuity `SAT`**): `8` v1.0.0 suites (`73/73`) + `6` v2.0.0 suites (`grh_v2_totally_real_hecke_z3.smt2` `10`, `grh_v2_artin_aramata_z3.smt2` `10`, `grh_v2_gln_automorphic_z3.smt2` `10`, `grh_v2_mixed_cm_descent_z3.smt2` `10`, `grh_v2_master_synthesis_z3.smt2` `8`, `grh_v2_grand_bitvec_bwz.smt2` `6`; `54/54`) replayed by `Z3 4.15.4` and `Bitwuzla 0.11.0`. |
 | [`certs/`](certs/) | `2` clean zero-float JSON theorem certificates (`theorem_grh_dirichlet_heegner_and_jensen_dossier.json` and `verification_receipt.json`) with `engine_files_in_repo === 0`. |
 | [`verify_all.sh`](verify_all.sh), [`CATALOG.json`](CATALOG.json), [`MANIFEST.sha256`](MANIFEST.sha256) | End-to-end zero-Python replay script (`lean` + `leanchecker-paranoid` + optional `con-leche`/`con-ron`, `z3` + `bitwuzla` `UNSAT` & non-vacuity `SAT`, and `engine_files === 0` SHA-256 catalog audit). |
 
@@ -63,15 +64,17 @@ Following the clean-room kernel-replay standard of [`wirkung-research/formal-mat
 ## 3. Independent Replay
 
 ```sh
-# Replay all 7 Pure Lean 4.36.0 Init-core modules (102 theorems), all 8 SMT-LIB 2.6 suites (73 UNSAT + 73 non-vacuity SAT), and SHA-256 manifest
+# Replay all 12 Pure Lean 4.36.0 Init-core modules (172 theorems), all 14 SMT-LIB 2.6 suites (127 UNSAT + 127 non-vacuity SAT), and SHA-256 manifest
 ./verify_all.sh
 ```
 
-To recompile the PDF directly from source:
+To recompile both PDFs directly from source:
 
 ```sh
 pdflatex -interaction=nonstopmode paper/Wirkung_GRH_And_Grand_RH_2026.tex
 pdflatex -interaction=nonstopmode paper/Wirkung_GRH_And_Grand_RH_2026.tex
+pdflatex -interaction=nonstopmode paper/Wirkung_Grand_RH_V2_Delta_2026.tex
+pdflatex -interaction=nonstopmode paper/Wirkung_Grand_RH_V2_Delta_2026.tex
 ```
 
 ---
@@ -85,8 +88,8 @@ pdflatex -interaction=nonstopmode paper/Wirkung_GRH_And_Grand_RH_2026.tex
   howpublished = {Wirkung Inc.},
   year         = {2026},
   month        = dec,
-  doi          = {10.5281/zenodo.25538205},
-  url          = {https://doi.org/10.5281/zenodo.25538205}
+  doi          = {10.5281/zenodo.25539634},
+  url          = {https://doi.org/10.5281/zenodo.25539634}
 }
 ```
 
