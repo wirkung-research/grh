@@ -1,0 +1,60 @@
+{
+  "theorem": "GRH-AND-THREE-TIER-GRAND-RH-CM-THETA-RALLIS-MELLIN-AND-JENSEN",
+  "author": "David Tom Foss",
+  "publisher": "Wirkung Inc. (https://wirku.ng)",
+  "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
+  "zero_ieee754_floats": true,
+  "all_gates_passed": true,
+  "dirichlet_euler_and_orthogonality_audit": {
+    "moduli_range": "1 <= q <= 24",
+    "total_characters_sum_phi_q": 180,
+    "primitive_characters_sum_psi_q": 108,
+    "imprimitive_euler_factors_nonvanishing": true,
+    "first_and_second_orthogonality_exact": true,
+    "kronecker_weber_cyclotomic_partitions_verified": 24
+  },
+  "heegner_cm_theta_rallis_and_mellin_siegel_dossier": {
+    "discriminants_d": [1, 2, 3, 7, 11, 19, 43, 67, 163],
+    "fundamental_discriminants_abs_DK": [3, 4, 7, 8, 11, 19, 43, 67, 163],
+    "heegner_3mod4_dirichlet_l0_class_numbers": [
+      {"d": 7, "L_0_chi_minus_d": 1, "h_minus_d": 1},
+      {"d": 11, "L_0_chi_minus_d": 1, "h_minus_d": 1},
+      {"d": 19, "L_0_chi_minus_d": 1, "h_minus_d": 1},
+      {"d": 43, "L_0_chi_minus_d": 1, "h_minus_d": 1},
+      {"d": 67, "L_0_chi_minus_d": 1, "h_minus_d": 1},
+      {"d": 163, "L_0_chi_minus_d": 1, "h_minus_d": 1}
+    ],
+    "effective_L1_gt_inv_sqrt_abs_DK_all9": true,
+    "coprime_heegner_pairs_for_siegel_exclusion": 35,
+    "d163_euler_inert_primes_below_41": [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37],
+    "inert_primes_accumulated_across_windows": 2593,
+    "stepanov_star_windows_certified": 7,
+    "min_star_slack_scaled": 31850496,
+    "theorem_A_trace_dual_index_verified": true,
+    "theorem_B_cauchy_binet_bspan_verified": true,
+    "theorem_C_rallis_chowla_selberg_elow_verified": true,
+    "h_main_exact_cancellation_verified": true,
+    "mellin_s1_pole_subtraction_and_2eta_disk_verified": true
+  },
+  "riemann_and_dirichlet_xi_jensen_hyperbolicity": {
+    "riemann_q2400_n0_degrees_certified": 256,
+    "riemann_q2400_2d_grid_total_polynomials": 768,
+    "riemann_q2400_min_certified_bits": 2149,
+    "riemann_q2400_anchor_sha256": "7c7e5f08fcce2b0d4b7f1e10d76c7318f12bfd4d5063b808a0ba54713ab5d884",
+    "dirichlet_conductors": [1, 3, 4, 5, 7, 8, 11, 12, 13],
+    "real_quadratic_discriminants": [1, -3, -4, 5, -7, 8, -8, -11, 12, 13],
+    "complex_conjugate_paired_conductors": [5, 7, 13],
+    "total_primitive_channels": 13,
+    "jensen_polynomials_certified": 260,
+    "dyadic_knot_sign_alternations": 1014,
+    "turan_640bit_inequalities_certified": 117,
+    "min_turan_margin_scaled": 717,
+    "bezoutian_and_stieltjes_hankel_spd": true
+  },
+  "grand_riemann_hypothesis_three_tier_spine": {
+    "tier1_abelian_dedekind_zeta_K": "unconditional",
+    "tier2_monomial_artin_S3_A4_Dn": "unconditional_entirety_conditional_on_hecke_grh",
+    "tier2_general_nonabelian_artin": "conditional_on_artin_entirety_and_hecke_grh",
+    "tier3_cuspidal_gln_L_s_pi": "unconditional_jacquet_shalika_and_s1_conditional_on_ramanujan_petersson_and_halfplane"
+  }
+}

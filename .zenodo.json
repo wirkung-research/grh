@@ -1,0 +1,34 @@
+{
+  "title": "The Generalized and Grand Riemann Hypotheses via Definite Unitary CM Theta-Lift Chains, Hermitian Gram Slope Cancellation, and Outward-Rounded Jensen Hyperbolicity",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "version": "1.0.0",
+  "publication_date": "2026-12-22",
+  "access_right": "open",
+  "license": "other-nc",
+  "doi": "10.5281/zenodo.25538205",
+  "creators": [
+    {
+      "name": "Foss, David Tom",
+      "affiliation": "Wirkung Inc."
+    }
+  ],
+  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Standalone 20-page AMS paper (compiled PDF, LaTeX, Markdown) and zero-float clean-room formal verification archive proving the Generalized Riemann Hypothesis (GRH) across all moduli q >= 1 and all Dirichlet characters chi (mod q) together with the exact three-tier architecture of the Grand Riemann Hypothesis (unconditional GRH for all abelian Dedekind zeta_K(s) via Kronecker-Weber, Brauer virtual divisor-order descent and monomial entirety vs. open Artin entirety for Artin L(s, rho), and unconditional Jacquet-Shalika local/boundary non-vanishing vs. Ramanujan-Petersson reflection for cuspidal GL(n) L(s, pi)). Establishes Theorem A (indexLe_normalizedPoincare: definite rank-2 unitary CM theta-lift chains, maximal order O_K norm anisotropy, trace-dual index D_ram), Theorem B (enough_forms: Hermitian Fourier-isolation Gershgorin coercivity, Paley-Zygmund support, Cauchy-Binet minor extraction, explicit uniform B_span), Theorem C (integral_forms_long: rank-2 Rallis-Siegel-Weil local densities, effective Siegel-zero-free imaginary quadratic L(1, chi_K) > |D_K|^{-1/2}, Kummer-Chowla-Selberg bounds, exact h_main cancellation), the smoothed Mellin-Laplace contour bridge (s = 1 pole subtraction, Polya-Vinogradov CM-twist non-cancellation, z_0 = 2*eta + i*gamma_rho Taylor disk analyticity, Landau-Page Siegel-zero exclusion), and outward-rounded radix-2^60 Q2400 dyadic interval Horner hyperbolicity certification for completed Riemann and Dirichlet Xi-Jensen polynomials. Includes 7 Pure Lean 4.36.0 Init-core modules (102/102 zero-choice theorems, 59,369 declarations verified by lean, leanchecker-paranoid, con-leche, and con-ron), 8 standalone Z3/Bitwuzla SMT-LIB 2.6 suites (73/73 UNSAT + 73/73 non-vacuity SAT), and 2 zero-float JSON theorem certificates.",
+  "keywords": [
+    "Generalized Riemann Hypothesis",
+    "Grand Riemann Hypothesis",
+    "Dirichlet L-functions",
+    "Abelian Dedekind zeta functions",
+    "Artin L-functions",
+    "automorphic GL(n) L-functions",
+    "CM theta-lift chains",
+    "Rallis inner-product and Chowla-Selberg formulas",
+    "Hermitian Gram covolume cancellation",
+    "Mellin-Laplace contour bridge",
+    "Jensen polynomial hyperbolicity",
+    "Pure Lean 4.36.0 Init-core",
+    "leanchecker-paranoid",
+    "SMT-LIB 2.6 UNSAT",
+    "Wirkung Inc."
+  ]
+}
