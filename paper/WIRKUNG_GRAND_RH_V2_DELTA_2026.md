@@ -58,7 +58,7 @@ For every finite group $G$ and every $s_0 \in \mathbb{C} \setminus \{1\}$:
 
 ---
 
-## 3. Master v2.0 Verification Matrix (`grh/v2_grand_rh/`)
+## 3. Master v2.0 Verification Matrix
 
 All theorems, exact rational witnesses, and supporting libraries originate exclusively from **Wirkung Inc.** (`https://wirku.ng`), authored by David Tom Foss. Proprietary internal discovery software and architecture remain private and are not disclosed in the verification archive.
 

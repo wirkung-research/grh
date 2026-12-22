@@ -32,7 +32,7 @@
 \newcommand{\A}{\mathbb{A}}
 \newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
 \newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
-\newcommand{\lthm}[1]{{\footnotesize\nolinkurl{#1}}}
+\newcommand{\lthm}[1]{{\footnotesize\upshape\nolinkurl{#1}}}
 \makeatletter
 \g@addto@macro\UrlBreaks{\do\_}
 \makeatother
@@ -60,7 +60,7 @@
 \setlist[enumerate]{topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
 \setlist[itemize]{topsep=2pt,itemsep=1pt,parsep=0pt,partopsep=0pt}
 
-\title[Grand Riemann Hypothesis v2.0 Monograph Delta]{Grand Riemann Hypothesis v2.0 Monograph Delta:\\Unconditional Totally Real and Central-$V_4$ Mixed-Signature Closures,\\Aramata--Brauer--Heilbronn Artin Descent, Cuspidal $\GL(n)$ Functoriality,\\and Machine-Checked Structural Obstruction Witnesses}
+\title[Grand Riemann Hypothesis v2.0 Monograph Delta]{Grand Riemann Hypothesis v2.0 Monograph Delta:\\Unconditional Totally Real and Central-$V_4$ Mixed-Signature Closures,\\Aramata--Brauer--Heilbronn Artin Descent, and Cuspidal $\GL(n)$\\Functoriality with Structural Obstruction Witnesses}
 \author{David Tom Foss}
 \address{Wirkung Inc., \texttt{wirku.ng}}
 \email{contact@wirku.ng}
@@ -257,6 +257,7 @@ All $16$ theorems of Frontier~C are verified without \texttt{Classical.choice} i
 \end{enumerate}
 \end{theorem}
 
+\clearpage
 \section{Master v2.0 Classification and Clean-Room Verification Summary}
 \label{sec:v2_master_table}
 
@@ -287,6 +288,6 @@ Cuspidal Non-CM $\GL(n)$ ($n \ge 2$: $\Delta, E_{11a1}$, Maass) & Conditional (R
 
 \FloatBarrier
 
-\noindent\textbf{Clean-Room Verification Summary.} All theorems, derivations, exact integer witnesses, and formal proofs originate exclusively from David Tom Foss at Wirkung Inc.\ (\texttt{https://wirku.ng}). Proprietary internal discovery software and architecture remain private and are not disclosed in the verification archive. Verified across \nolinkurl{grh/v2_grand_rh/}: $5$ zero-choice Pure \texttt{Lean~4.36.0} \texttt{Init}-core modules ($70/70$ theorems; $172/172$ cumulative with v1.0.0, checked by \texttt{lean}, \texttt{leanchecker-paranoid}, \texttt{con-leche}, and \texttt{con-ron}), $6$ standalone \texttt{SMT-LIB~2.6} suites ($54/54$ \texttt{UNSAT} + $54/54$ non-vacuity \texttt{SAT}; $127/127$ cumulative, checked by \texttt{Z3~4.15.4} and \texttt{Bitwuzla~0.11.0}), and strictly zero-floating-point, zero-division C11 verification (\texttt{HW\_FP\_OR\_SIMD = 0}, \texttt{RAW\_DIV = 0}, \texttt{FORBIDDEN\_LIBS = 0}).
+\noindent\textbf{Clean-Room Verification Summary.} All theorems, derivations, exact integer witnesses, and formal proofs originate exclusively from David Tom Foss at Wirkung Inc.\ (\texttt{https://wirku.ng}). Proprietary internal discovery software and architecture remain private and are not disclosed in the verification archive. Verified across this clean-room archive: $5$ zero-choice Pure \texttt{Lean~4.36.0} \texttt{Init}-core modules ($70/70$ theorems; $172/172$ cumulative with v1.0.0, checked by \texttt{lean}, \texttt{leanchecker-paranoid}, \texttt{con-leche}, and \texttt{con-ron}), $6$ standalone \texttt{SMT-LIB~2.6} suites ($54/54$ \texttt{UNSAT} + $54/54$ non-vacuity \texttt{SAT}; $127/127$ cumulative, checked by \texttt{Z3~4.15.4} and \texttt{Bitwuzla~0.11.0}), and strictly zero-floating-point, zero-division C11 verification (\texttt{HW\_FP\_OR\_SIMD = 0}, \texttt{RAW\_DIV = 0}, \texttt{FORBIDDEN\_LIBS = 0}).
 
 \end{document}

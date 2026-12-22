@@ -4,7 +4,7 @@
   "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
   "engine_files": 0,
   "file_count": 41,
-  "merkle_root": "8a19d45d89d7303d482af00a5318b1e35399861c7247bfa7f54b06a56f72b40c",
+  "merkle_root": "16997d3229938c4ec699f8d29541924d912c8d5b398099dcb0e3d48ee740bb58",
   "files": [
     {
       "path": ".gitignore",
@@ -43,8 +43,8 @@
     },
     {
       "path": "paper/WIRKUNG_GRAND_RH_V2_DELTA_2026.md",
-      "bytes": 13770,
-      "sha256": "5132b22c4f8768337688f54abb155011c978285cea594cc56e55fd5b358ebc61"
+      "bytes": 13749,
+      "sha256": "948173394532c27993f8d286ca2c6245a42b644718d64ee99955aba3ec0b7351"
     },
     {
       "path": "paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md",
@@ -63,13 +63,13 @@
     },
     {
       "path": "paper/Wirkung_Grand_RH_V2_Delta_2026.pdf",
-      "bytes": 622184,
-      "sha256": "a86182381a368dab217532de358d941ccb119e2d302552b6417e4e02889f1545"
+      "bytes": 610556,
+      "sha256": "3b06ade0f0b4036d1486206b233c68d921b71f74277c15ac5490534276d94776"
     },
     {
       "path": "paper/Wirkung_Grand_RH_V2_Delta_2026.tex",
-      "bytes": 37842,
-      "sha256": "7e4b28714fe8c797c383e313386811d208867c759a57d6ff49bdd2e47ce0d11c"
+      "bytes": 37844,
+      "sha256": "8c1a50bc6649aae419a0825aabc8545b3ee8ea76171949110712a28562d6bac4"
     },
     {
       "path": "proofs/GrhFossJensenAndXiDirichletCore.lean",
