@@ -6,12 +6,12 @@ authors:
     given-names: "David Tom"
     affiliation: "Wirkung Inc."
     email: "contact@wirku.ng"
-doi: "10.5281/zenodo.25551118"
+doi: "10.5281/zenodo.25553052"
 repository-code: "https://github.com/wirkung-research/grh"
 url: "https://wirku.ng"
 license: "LicenseRef-PolyForm-NC-1.0.0-NoClaude"
 date-released: "2026-12-23"
-version: "2.1.0"
+version: "2.2.0"
 keywords:
   - generalized-riemann-hypothesis
   - grand-riemann-hypothesis

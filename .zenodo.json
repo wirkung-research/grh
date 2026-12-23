@@ -1,19 +1,19 @@
 {
-  "title": "The Generalized and Grand Riemann Hypotheses via Definite Unitary CM Theta-Lift Chains, Hermitian Gram Slope Cancellation, and Outward-Rounded Jensen Hyperbolicity (v2.1.0)",
+  "title": "The Generalized and Grand Riemann Hypotheses via Definite Unitary CM Theta-Lift Chains, Hermitian Gram Slope Cancellation, and Outward-Rounded Jensen Hyperbolicity (v2.2.0)",
   "upload_type": "publication",
   "publication_type": "article",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "publication_date": "2026-12-23",
   "access_right": "open",
   "license": "other-nc",
-  "doi": "10.5281/zenodo.25551118",
+  "doi": "10.5281/zenodo.25553052",
   "creators": [
     {
       "name": "Foss, David Tom",
       "affiliation": "Wirkung Inc."
     }
   ],
-  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Version 2.1.0 explicitly constructs concrete finite-genus shifts Xi = X_m x {0,...,L-1} (N/r = L = ceil((log b)^2)) and strictly positive cleared weights w_{x,l} = D_Gamma / (|Gamma_x| d_l^2) <= W_max = D_Gamma <= 5,760 (Minkowski GL_4(Z) bound), proving via Schur's test (|lambda_a(T_p)| <= d_p, no Ramanujan-Petersson) and inductive two-sided Bernoulli enclosure (1/2 <= mu_a <= 2) exact finite-genus Petersson off-diagonal vanishing M_{ab} = 0 (a != b), unconditional uniform strict diagonal isolation M_{aa} - sum_{b != a} |M_{ab}| >= gamma_iso = D_Gamma / 4 > 0 (plus perturbed stability gamma_iso^{pert} = D_Gamma / 8), exact constant ratio cancellation W_max / gamma_iso = 4 (log 4 < 2 <= 2 (log b)^4, B_fourier <= 6 r (log b)^4), Parseval-Bernoulli norm ceilings, and direct canonical slice I_0 determinant positivity det G(I_0) >= 4^{-r} > 0, closing Theorem B (enough_forms) and Theorem 1.1 with zero open Fourier-isolation hypothesis. Includes both updated monographs (Wirkung_GRH_And_Grand_RH_2026.pdf, 22 pp.; Wirkung_Grand_RH_V2_Delta_2026.pdf, 7 pp.) and the complete zero-float clean-room formal verification archive (engine_files = 0): 13 zero-choice Pure Lean 4.36.0 Init-core modules (188/188 public theorems, zero Mathlib, zero Classical.choice, zero sorryAx, zero Lean.ofReduceBool, checked by lean, leanchecker-paranoid, con-leche, and con-ron) and 16 standalone SMT-LIB 2.6 suites (141/141 UNSAT + 141/141 non-vacuity SAT across Z3 4.15.4 and Bitwuzla 0.11.0).",
+  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Version 2.2.0 closes the explicit analytical identification of the finite-genus Hecke-delta lifts P~_{xi_{x,l}} = U_{l,chi*}(M~_{m,chi*}(delta_x)) (v2.1.0) with the chi*-twisted definite unitary Weil-theta lifts of Theorems A and C: proving that the T = I_2 unit-similitude Poincare-Fourier shell of the chi*-twisted Weil theta kernel counts Hermitian lattice isomorphisms Iso(L_x, L_y) weighted by eta_{chi*}(x)^{-1} eta_{chi*}(y) and equals |Gamma_x| delta_{x,y} = delta_x(y) identically (Theta_{chi*}^{PF}(Phi_0) = Id, zero central L(1/2) vanishing obstruction), establishing unitary chi*-twist Petersson isometry, twisted Hecke spectrum preservation (T_{p,chi*} = eta_{chi*} T_p eta_{chi*}^{-1}), exact Weil-Hecke equivariance Theta_{chi*}^{PF}(omega_{chi*}(1, U_l) Phi) = U_{l,chi*}^{aut} Theta_{chi*}^{PF}(Phi), strict positivity of local rank-2 Rallis-Siegel-Weil transfer factors (>= 3^{|S|} > 0), exact preservation of M^Theta_{ab} = 0 (a != b), gamma_iso^Theta = tau_min^2 D_Gamma / 4 > 0, and W_max / gamma_iso^Theta = 4 (at tau_a = 1), and alpha_m^{2r} Cauchy-Binet/h_main scale invariance across Theorems A, B, and C. Includes both updated monographs (Wirkung_GRH_And_Grand_RH_2026.pdf and Wirkung_Grand_RH_V2_Delta_2026.pdf) and the complete zero-float clean-room formal verification archive (engine_files = 0): 14 zero-choice Pure Lean 4.36.0 Init-core modules (200/200 public theorems, zero Mathlib, zero Classical.choice, zero sorryAx, zero Lean.ofReduceBool, checked by lean, leanchecker-paranoid, con-leche, and con-ron) and 18 standalone SMT-LIB 2.6 suites (153/153 UNSAT + 153/153 non-vacuity SAT across Z3 4.15.4 and Bitwuzla 0.11.0).",
   "keywords": [
     "Generalized Riemann Hypothesis",
     "Grand Riemann Hypothesis",
