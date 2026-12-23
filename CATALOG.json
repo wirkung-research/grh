@@ -1,10 +1,10 @@
 {
   "repository": "wirkung-research/grh",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "license": "LicenseRef-PolyForm-NC-1.0.0-NoClaude",
   "engine_files": 0,
-  "file_count": 41,
-  "merkle_root": "16997d3229938c4ec699f8d29541924d912c8d5b398099dcb0e3d48ee740bb58",
+  "file_count": 44,
+  "merkle_root": "49f1e341b8cbec7c7b4cc48a684f88dbdf7d2bd5e46f5331f0ed15eccbe830f4",
   "files": [
     {
       "path": ".gitignore",
@@ -13,13 +13,13 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 3464,
-      "sha256": "21fe3867fcb67cb1c0e262f23cc7bd56e912b2381904d0bff14c839e810b70ab"
+      "bytes": 2734,
+      "sha256": "a78f264fa5bf750eff3b7aa69f71611f5a465dafe6a02f7dbf3aa305e4ac1037"
     },
     {
       "path": "CITATION.cff",
       "bytes": 971,
-      "sha256": "d33f50a22e21064e3243f263b2cb8f69a2d7f3e92ac7ef58f6e31e43417a6782"
+      "sha256": "af3a3ecdf3d845df1461b254db2f6a0abde99c1bde060c10c4458371513a9d63"
     },
     {
       "path": "LICENSE",
@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13952,
-      "sha256": "04e2a24e931a603da06c91ad0bed36331464def36cc2cf71b792387e1da95e3b"
+      "bytes": 16070,
+      "sha256": "c88e5c87d932f69ddf93f1f55a404fe83fbc378e3272d405e5d5b1b1613a266a"
     },
     {
       "path": "certs/theorem_grh_dirichlet_heegner_and_jensen_dossier.json",
@@ -38,38 +38,38 @@
     },
     {
       "path": "certs/verification_receipt.json",
-      "bytes": 1956,
-      "sha256": "2deac6fd847faee84bf902b1cadab295acad0b6646e3fd5fc8200f03c3c0bd9b"
+      "bytes": 2169,
+      "sha256": "07ec33f0036fa6310dcd64a84a066d32798ac5ecb64be36908ff7dc18c97388c"
     },
     {
       "path": "paper/WIRKUNG_GRAND_RH_V2_DELTA_2026.md",
-      "bytes": 13749,
-      "sha256": "948173394532c27993f8d286ca2c6245a42b644718d64ee99955aba3ec0b7351"
+      "bytes": 14011,
+      "sha256": "58352119abca15c4a5419cba3351edd08f3ccc638ac2619a6f6f9f8d292fd904"
     },
     {
       "path": "paper/WIRKUNG_GRH_AND_GRAND_RH_2026.md",
-      "bytes": 25120,
-      "sha256": "0ea2b877e53a178a87150e3a405d2d0ea0cd16ff28e9ad91ee3b102e98ee0dae"
+      "bytes": 29095,
+      "sha256": "672cea60f56aa8abd69f93556d62cd631019d82ac696077e0d3cea115b4f97f8"
     },
     {
       "path": "paper/Wirkung_GRH_And_Grand_RH_2026.pdf",
-      "bytes": 744522,
-      "sha256": "05f185f507adb3e8a82ba7dde3c6384ae01d041582b96e844f9e6138eb91a2be"
+      "bytes": 773856,
+      "sha256": "975ceb6aa94124584b977c3380ced5e779987417131c861c4148a8e13512aeb5"
     },
     {
       "path": "paper/Wirkung_GRH_And_Grand_RH_2026.tex",
-      "bytes": 102489,
-      "sha256": "787e3eb03bb44b3ae2dd144be16050a26f7f039622d41cebd9587bb529314885"
+      "bytes": 117964,
+      "sha256": "271122c8b8aff59a119b28756c271c9e5f4756478dbaf3496a86f3aaae72f88c"
     },
     {
       "path": "paper/Wirkung_Grand_RH_V2_Delta_2026.pdf",
-      "bytes": 610556,
-      "sha256": "3b06ade0f0b4036d1486206b233c68d921b71f74277c15ac5490534276d94776"
+      "bytes": 622068,
+      "sha256": "0ebeb2e7a505720e45814d8d066e687822fbe9d7f96a4115ffcca6fdbf5ada40"
     },
     {
       "path": "paper/Wirkung_Grand_RH_V2_Delta_2026.tex",
-      "bytes": 37844,
-      "sha256": "8c1a50bc6649aae419a0825aabc8545b3ee8ea76171949110712a28562d6bac4"
+      "bytes": 38656,
+      "sha256": "b856a3a038c6a3cb399e85490499b8794759437cb9bd5dac1389611b26e11520"
     },
     {
       "path": "proofs/GrhFossJensenAndXiDirichletCore.lean",
@@ -90,6 +90,11 @@
       "path": "proofs/GrhGrandSharpeningCore.lean",
       "bytes": 41419,
       "sha256": "57eeec4fc8a54453923c7f1e25fedb7613ecc0c2a216e9d735983b3d11385ac7"
+    },
+    {
+      "path": "proofs/GrhPoincareFourierExistenceCore.lean",
+      "bytes": 66037,
+      "sha256": "75317ddce67cc201fc37498be7d0edb7dfa547ef6308cd302f61f06675afc9ef"
     },
     {
       "path": "proofs/GrhReductionAndLandauCore.lean",
@@ -155,6 +160,16 @@
       "path": "smt2/grh_grand_sharpening_z3.smt2",
       "bytes": 6485,
       "sha256": "0f102d062590394ea111ef38741af7a5d94406c70123fc34f5d6887a477cc2da"
+    },
+    {
+      "path": "smt2/grh_poincare_fourier_existence_bwz.smt2",
+      "bytes": 5012,
+      "sha256": "844166fb40e144ac406ccff20c7a2e2df872ae9e30b1828392b827a651cea923"
+    },
+    {
+      "path": "smt2/grh_poincare_fourier_existence_z3.smt2",
+      "bytes": 8909,
+      "sha256": "410f731396db354578418e22bf4fc7ad9687765f25d9c3487a0648c9979849a2"
     },
     {
       "path": "smt2/grh_qarb_jensen_horner_z3.smt2",

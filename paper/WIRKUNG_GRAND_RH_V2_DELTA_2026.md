@@ -1,11 +1,11 @@
-> **Version:** `2.0.0` (22 December 2026) | **DOI:** [`10.5281/zenodo.25539634`](https://doi.org/10.5281/zenodo.25539634) | **Concept DOI:** [`10.5281/zenodo.25538204`](https://doi.org/10.5281/zenodo.25538204) | **v1.0.0 Baseline DOI:** [`10.5281/zenodo.25538205`](https://doi.org/10.5281/zenodo.25538205)
+> **Version:** `2.1.0` (23 December 2026) | **DOI:** [`10.5281/zenodo.25551118`](https://doi.org/10.5281/zenodo.25551118) | **Concept DOI:** [`10.5281/zenodo.25538204`](https://doi.org/10.5281/zenodo.25538204) | **v2.0.0 DOI:** [`10.5281/zenodo.25539634`](https://doi.org/10.5281/zenodo.25539634) | **v1.0.0 Baseline DOI:** [`10.5281/zenodo.25538205`](https://doi.org/10.5281/zenodo.25538205)
 
 # Grand Riemann Hypothesis v2.0 Monograph Delta: Unconditional Totally Real and Central-$V_4$ Closures, Aramata–Brauer–Heilbronn Artin Descent, Cuspidal $\mathrm{GL}(n)$ Functoriality, and Machine-Checked Obstruction Witnesses
 
 **Author:** David Tom Foss (Wirkung Inc., `wirku.ng`, `contact@wirku.ng`)  
-**Date:** December 22, 2026  
-**Baseline Archive:** v1.0.0 (`10.5281/zenodo.25538205`, $102$ Pure `Lean 4.36.0` `Init`-core theorems, $73$ `SMT-LIB 2.6` obligations)  
-**v2.0 Delta Archive:** $70$ new zero-choice Pure `Lean 4.36.0` `Init`-core theorems ($5$ modules under `namespace Wirkung.Grh.V2.*`, $172$ cumulative) + $54$ new `SMT-LIB 2.6` `UNSAT` & $54$ non-vacuity `SAT` obligations ($6$ suites, $127$ cumulative) + Zero-FP / Zero-DIV C11 verification  
+**Date:** December 23, 2026  
+**Baseline Archive:** v1.0.0 (`10.5281/zenodo.25538205`, $102$ Pure `Lean 4.36.0` `Init`-core theorems, $73$ `SMT-LIB 2.6` obligations) + v2.1.0 explicit $(w_j,\xi_j)$ isolation closure (`GrhPoincareFourierExistenceCore.lean`, $16$ theorems, $14$ `SMT-LIB 2.6` obligations; $W_{\max}/\gamma_{\mathrm{iso}} = 4$)  
+**Cumulative v2.1.0 Archive:** $188$ zero-choice Pure `Lean 4.36.0` `Init`-core theorems ($13$ modules, checked by `lean`, `leanchecker-paranoid`, `con-leche`, `con-ron`) + $141$ `SMT-LIB 2.6` `UNSAT` & $141$ non-vacuity `SAT` obligations ($16$ suites in `Z3 4.15.4` and `Bitwuzla 0.11.0`)  
 **SPDX-License-Identifier:** `LicenseRef-PolyForm-NC-1.0.0-NoClaude`
 
 ---

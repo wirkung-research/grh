@@ -1,23 +1,24 @@
 {
-  "title": "The Generalized and Grand Riemann Hypotheses via Definite Unitary CM Theta-Lift Chains, Hermitian Gram Slope Cancellation, and Outward-Rounded Jensen Hyperbolicity (v2.0.0)",
+  "title": "The Generalized and Grand Riemann Hypotheses via Definite Unitary CM Theta-Lift Chains, Hermitian Gram Slope Cancellation, and Outward-Rounded Jensen Hyperbolicity (v2.1.0)",
   "upload_type": "publication",
   "publication_type": "article",
-  "version": "2.0.0",
-  "publication_date": "2026-12-22",
+  "version": "2.1.0",
+  "publication_date": "2026-12-23",
   "access_right": "open",
   "license": "other-nc",
-  "doi": "10.5281/zenodo.25539634",
+  "doi": "10.5281/zenodo.25551118",
   "creators": [
     {
       "name": "Foss, David Tom",
       "affiliation": "Wirkung Inc."
     }
   ],
-  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Version 2.0.0 includes the complete v1.0.0 20-page AMS monograph (Wirkung_GRH_And_Grand_RH_2026.pdf, DOI 10.5281/zenodo.25538205) AND the new v2.0.0 Grand Riemann Hypothesis Monograph Delta (Wirkung_Grand_RH_V2_Delta_2026.pdf, 7 pp.), together with a unified zero-float clean-room formal verification archive (engine_files = 0). Unconditionally closes: (1) full Dirichlet GRH across all moduli q >= 1 and all abelian Dedekind zeta_K(s); (2) ray-class Hecke-GRH over every totally real number field F (all degrees d_F >= 1, compact U(2)(R)^{d_F}, Lubin-Tate height-2 inert lift, Hasse regulator cancellation h_F | h_E, Q_{E/F} w_E < (2*pi)^{d_F}); (3) Dedekind GRH for every totally real number field K (arbitrary non-abelian/non-Galois closure A_5, S_5, S_n via positive-integer Ramanujan-sum Aramata-Brauer identity) and every CM/abelian-over-totally-real field; (4) mixed-signature (r_2 > 0) and totally complex Galois extensions with G/Z(G) isomorphic to V_4 (all D_4, pure quartics Q(2^{1/4}), totally complex Q_8, and order-2-asymmetry CM Hecke characters); (5) complete S_4 monomiality, even solvable 2T/2O Artin GRH (Langlands-Tunnell), Heilbronn-Stark-Foote-Murty L^2 order bound, and complete 9/9 irrep entirety for odd 2I = SL_2(F_5) plus monomial rho_6 entirety for even 2I; and (6) holomorphic GL(2) + all-order Newton-Thorne Sym^m temperedness (theta = 0), Kim-Sarnak Maass Sym^2 twist diagonal non-vanishing (7/32 < 1), Brandt Theorem B, Godement-Jacquet shifted-disk equivalence, and outward-rounded Q2400/Q60 Jensen-Turan-Hankel certificates across zeta, 13 Dirichlet channels, Delta, E_11a1, E_14a1, E_27a1, E_32a1, E_36a1, E_49a1, and Q(2^{1/3}). Certifies exact irreducible structural obstructions (universal rank-n >= 2 Hermitian inert-prime pigeonhole isotropy, r_2 > 0 split indefiniteness, CM inert a_p = 0 / odd-order / weight-k >= 2 barriers, A_5 Farkas dual cones, and non-CM supersingular density-0 barrier). Verified across 12 Pure Lean 4.36.0 Init-core modules (172/172 zero-choice theorems, zero Mathlib, zero Classical.choice, zero sorryAx, checked by lean, leanchecker-paranoid, con-leche, and con-ron) and 14 standalone SMT-LIB 2.6 suites (127/127 UNSAT + 127/127 non-vacuity SAT in Z3 4.15.4 and Bitwuzla 0.11.0).",
+  "description": "Published by Wirkung Inc. (https://wirku.ng), authored by David Tom Foss (contact@wirku.ng). Version 2.1.0 explicitly constructs concrete finite-genus shifts Xi = X_m x {0,...,L-1} (N/r = L = ceil((log b)^2)) and strictly positive cleared weights w_{x,l} = D_Gamma / (|Gamma_x| d_l^2) <= W_max = D_Gamma <= 5,760 (Minkowski GL_4(Z) bound), proving via Schur's test (|lambda_a(T_p)| <= d_p, no Ramanujan-Petersson) and inductive two-sided Bernoulli enclosure (1/2 <= mu_a <= 2) exact finite-genus Petersson off-diagonal vanishing M_{ab} = 0 (a != b), unconditional uniform strict diagonal isolation M_{aa} - sum_{b != a} |M_{ab}| >= gamma_iso = D_Gamma / 4 > 0 (plus perturbed stability gamma_iso^{pert} = D_Gamma / 8), exact constant ratio cancellation W_max / gamma_iso = 4 (log 4 < 2 <= 2 (log b)^4, B_fourier <= 6 r (log b)^4), Parseval-Bernoulli norm ceilings, and direct canonical slice I_0 determinant positivity det G(I_0) >= 4^{-r} > 0, closing Theorem B (enough_forms) and Theorem 1.1 with zero open Fourier-isolation hypothesis. Includes both updated monographs (Wirkung_GRH_And_Grand_RH_2026.pdf, 22 pp.; Wirkung_Grand_RH_V2_Delta_2026.pdf, 7 pp.) and the complete zero-float clean-room formal verification archive (engine_files = 0): 13 zero-choice Pure Lean 4.36.0 Init-core modules (188/188 public theorems, zero Mathlib, zero Classical.choice, zero sorryAx, zero Lean.ofReduceBool, checked by lean, leanchecker-paranoid, con-leche, and con-ron) and 16 standalone SMT-LIB 2.6 suites (141/141 UNSAT + 141/141 non-vacuity SAT across Z3 4.15.4 and Bitwuzla 0.11.0).",
   "keywords": [
     "Generalized Riemann Hypothesis",
     "Grand Riemann Hypothesis",
     "Dirichlet L-functions",
+    "Poincare-Fourier isolation",
     "Totally real Dedekind zeta functions",
     "Hecke L-functions",
     "CM extensions",
